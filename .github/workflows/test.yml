@@ -52,6 +52,7 @@ jobs:
       - run: nub run format:check
       - run: nub run lint:check
       - run: nub run check:comments
+      - run: nub run check:push-spread
 
   check-circular:
     runs-on: ubuntu-latest
